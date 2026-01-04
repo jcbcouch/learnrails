@@ -1,4 +1,14 @@
 Rails.application.routes.draw do
+  # resources :posts creates these 7 RESTful routes:
+  # GET    /posts          -> posts#index
+  # GET    /posts/new      -> posts#new  
+  # POST   /posts          -> posts#create
+  # GET    /posts/:id      -> posts#show
+  # GET    /posts/:id/edit -> posts#edit
+  # PATCH  /posts/:id      -> posts#update
+  # DELETE /posts/:id      -> posts#destroy
+  resources :posts
+  
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
 
   # Reveal health status on /up that returns 200 if the app boots with no exceptions, otherwise 500.
